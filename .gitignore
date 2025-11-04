@@ -22,3 +22,7 @@
 test.py
 pdf_renamer.pyproj
 /things to fix in next version.txt
+
+# Webapp uploads
+/webapp/uploads/*
+!/webapp/uploads/.gitkeep

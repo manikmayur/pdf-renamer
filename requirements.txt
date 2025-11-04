@@ -2,3 +2,5 @@ pdf2doi>=1.3
 pdf2bib>=1.0.3
 bibtexparser>=1.2.0
 colorama
+flask>=2.3.0
+werkzeug>=2.3.0

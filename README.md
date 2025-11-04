@@ -8,6 +8,7 @@ from your Python project.
  - [Description](#description)
  - [Installation](#installation)
  - [Usage](#usage)
+ - [Web Application](#web-application)
  - [Installing the shortcuts in the right-click context menu of Windows](#installing-the-shortcuts-in-the-right-click-context-menu-of-windows)
   - [Contributing](#contributing)
  - [License](#license)
@@ -116,7 +117,58 @@ $ pdfrenamer 'path/to/target' -f "{YYYY} - {Aetal} - {J} - {T}" -max_length_auth
 ```
 In this case the new values are saved in a settings.ini file inside the ```pdf-renamer``` folder (as can be checked by typing ```pdfrenamer --h``` again).
 
+## Web Application
 
+```pdf-renamer``` now includes a web-based interface for batch PDF renaming. This provides an easy-to-use graphical interface accessible through your web browser.
+
+### Running the Web Application
+
+1. Install the required dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Navigate to the webapp directory:
+```bash
+cd webapp
+```
+
+3. Start the Flask server:
+```bash
+python app.py
+```
+
+4. Open your web browser and navigate to:
+```
+http://localhost:5000
+```
+
+### Features
+
+The web application provides:
+
+- **Drag & Drop Interface**: Simply drag and drop multiple PDF files or select them through a file picker
+- **Format Templates**: Choose from pre-configured filename formats or create your own custom format
+- **Preview Mode**: Preview the new filenames before actually renaming the files
+- **Configuration Options**:
+  - Select filename format (default, author-year-title, etc.)
+  - Set text case (normal, camelCase, snake_case, kebab-case)
+  - Configure maximum words in title
+  - Set maximum author and filename lengths
+- **Batch Processing**: Process multiple PDFs at once
+- **Download Results**: Download all renamed PDFs as a zip file
+
+### Using the Web Application
+
+1. **Upload PDFs**: Drag and drop your PDF files or click to select them
+2. **Configure Settings**: Choose your preferred filename format and settings
+3. **Preview**: Click "Preview Renames" to see what the new filenames will be
+4. **Rename**: Click "Rename Files" to apply the changes
+5. **Download**: Download all renamed files as a zip archive
+
+The web interface uses all the same powerful features as the command-line tool, including metadata extraction via DOI/arXiv IDs and journal abbreviation lookups.
+
+## Installing the shortcuts in the right-click context menu of Windows
 
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
